@@ -1,0 +1,17 @@
+body{margin:0;font-family:Arial;background:#f2f2f2;color:#333;}
+header{background:#111;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;position:sticky;top:0;z-index:100;}
+header .logo{display:flex;align-items:center;}
+header .logo img{height:60px;margin-right:10px;}
+header nav a{color:#fff;margin-left:15px;text-decoration:none;font-weight:bold;}
+header nav a:hover{text-decoration:underline;}
+.banner{background:url('banner.jpg') center/cover no-repeat;height:280px;display:flex;align-items:center;justify-content:center;color:#0ff;font-size:32px;font-weight:bold;text-shadow:0 0 8px #000;}
+.container{width:90%;max-width:1000px;margin:20px auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+h2{text-align:center;color:#111;margin-bottom:15px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.card{background:#fff;padding:15px;border-radius:8px;text-align:center;box-shadow:0 2px 5px rgba(0,0,0,0.2);}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:5px;}
+.card h3{margin:10px 0 5px;}
+.card p{margin:5px 0;color:#666;}
+.card .btn{display:inline-block;padding:8px 15px;background:#111;color:#fff;text-decoration:none;border-radius:5px;margin-top:8px;}
+.card .btn:hover{background:#FFD700;color:#000;}
+footer{text-align:center;padding:15px;background:#111;color:#FFD700;margin-top:20px;}

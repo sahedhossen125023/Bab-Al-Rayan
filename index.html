@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAB AL RAYAN MOBILE PHONE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+<div class="logo" style="display:flex; align-items:center;">
+<img src="bablogo.png" alt="BAB AL RAYAN MOBILE PHONE" style="height:80px; margin-right:15px;">
+<h1 style="color:#FFD700;">BAB AL RAYAN MOBILE PHONE</h1>
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#shop">Shop</a>
+<a href="#details">Details</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+
+<section id="home" class="banner" style="background:url('Bab\ Al\ Rayan\ Mobile\ Store\ Banner.png') center/cover no-repeat; height:300px; display:flex; align-items:center; justify-content:center; color:#00ffff; font-size:32px; font-weight:bold; text-shadow:0 0 8px #000;">
+Premium Mobile Collection • Best Price in UAE
+</section>
+
+
+<section id="about" class="container">
+<h2>About Us</h2>
+<p>Welcome to BAB AL RAYAN MOBILE PHONE – Trusted mobile shop in Sharjah & Dubai. Authentic mobiles, excellent service, top brands including Samsung, Apple, Xiaomi, Oppo, Vivo.</p>
+</section>
+
+
+<section id="shop" class="container">
+<h2>Latest Mobiles</h2>
+<div class="grid" id="productList"></div>
+</section>
+
+
+<section id="details" class="container">
+<h2>Details</h2>
+<p>Original smartphones with warranty. Accessories, covers, screen protectors, Mobile phone repair also available. Cash on delivery inside Sharjah.</p>
+</section>
+
+
+<section id="contact" class="container">
+<h2>Contact Us</h2>
+<p><b>Phone:</b> 
+    <a href="tel:+971 55 858 6873">+971 55 858 6873</a>
+    <a href="tel:+971 55 110 5817">+971 55 110 5817</a>
+</p>
+<p><b>Location:</b> Adh Dhaid, United Arab Emirates · Sharjah, United Arab Emirates</p>
+<p><b>Option:</b> Add/change options available</p>
+<p><b>Social:</b> <a href="https://www.facebook.com/share/1BrXMSeLc4/" target="_blank">
+    Visit our Facebook Page
+</a></p>
+</section>
+
+
+<footer style="text-align:center; padding:15px; background:#111; color:#FFD700; margin-top:30px;">
+© 2025 BAB AL RAYAN MOBILE PHONE
+</footer>
+
+
+<script>
+const products = [
+{name:"Samsung Galaxy A15",price:"AED 450",img:"https://buyfastgadgets.ng/wp-content/uploads/2024/12/Samsung-Galaxy-A15.jpg",spec:"6GB/128GB, 50MP Camera"},
+{name:"iPhone 12",price:"AED 1150",img:"https://media.istockphoto.com/id/1347945603/photo/iphone-12-pro-max-blue-on-black-glass.jpg?s=612x612&w=0&k=20&c=XUHs8NBL7Cw4XKOpYkAr1dmdDOQiu6TVjDNuT9i-pEk=",spec:"128GB, Super Retina Display"},
+{name:"Xiaomi Redmi Note 13",price:"AED 520",img:"https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-13-1.jpg",spec:"108MP Camera, AMOLED"},
+{name:"Vivo Y21",price:"AED 360",img:"https://fdn2.gsmarena.com/vv/pics/vivo/vivo-y21-001.jpg",spec:"4GB/64GB"},
+{name:"Oppo A57",price:"AED 410",img:"https://www.oppo.com/content/dam/oppo/product-asset-library/specs/a57/a57-v1.png",spec:"6GB/128GB"}
+];
+let box = document.getElementById("productList");
+products.forEach(p=>{
+box.innerHTML += `
+<div class='card'>
+<img src='${p.img}' alt='${p.name}'>
+<h3>${p.name}</h3>
+<p>${p.spec}</p>
+<p><b>${p.price}</b></p>
+<a class='btn' href='https://wa.me/971558586873?text=I%20want%20to%20buy%20${encodeURIComponent(p.name)}'>Order Now</a>
+</div>
+`;
+});
+</script>
+
+
+</body>
+</html>
